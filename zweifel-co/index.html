@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title id="t-title">Notfallkarte Z&amp;CO.</title>
+<style>
+  :root { --red:#6B2045; --red-dark:#551937; --ink:#1d1d1f; --muted:#5f5f66; --bg:#f5f5f7; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         background:var(--bg); color:var(--ink); }
+  header { background:var(--red); color:#fff; padding:28px 20px 24px; text-align:center; }
+  header h1 { margin:0; font-size:28px; font-weight:700; letter-spacing:.2px; }
+  header p { margin:6px 0 0; font-size:15px; opacity:.9; }
+  main { max-width:440px; margin:0 auto; padding:24px 16px 40px; }
+  .card { background:#fff; border-radius:16px; padding:20px; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  .lead { margin:0 0 18px; font-size:16px; line-height:1.45; }
+  .btn { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; min-height:52px;
+         border-radius:12px; text-decoration:none; font-size:17px; font-weight:600; margin-top:12px; }
+  .btn-apple { background:#000; color:#fff; }
+  .btn-google { background:#fff; color:var(--ink); border:1.5px solid #dadce0; }
+  .btn svg { width:22px; height:22px; flex:none; }
+  .hint { color:var(--muted); font-size:14px; line-height:1.45; margin:16px 0 0; }
+  .status { color:var(--muted); font-size:14px; text-align:center; margin:0 0 6px; min-height:1em; }
+  .desktop { display:none; text-align:center; }
+  .desktop img { width:200px; height:200px; image-rendering:pixelated; margin:8px auto 0; display:block; }
+  .lang { margin-top:10px; font-size:13px; }
+  .lang a { color:#fff; opacity:.75; text-decoration:none; padding:2px 6px; }
+  .lang a.on { opacity:1; font-weight:700; text-decoration:underline; }
+  footer { text-align:center; color:var(--muted); font-size:12px; margin-top:28px; line-height:1.5; }
+</style>
+</head>
+<body>
+<header>
+  <h1 data-t="h1">Notfallkarte</h1>
+  <p>Zweifel &amp; Co. AG</p>
+  <div class="lang"><a href="#" data-lang="de">DE</a><a href="#" data-lang="fr">FR</a><a href="#" data-lang="it">IT</a></div>
+</header>
+<main>
+  <div class="card">
+    <p class="status" id="status"></p>
+    <p class="lead" data-t="lead">Die Notfallkarte mit allen wichtigen Notrufnummern f&uuml;r dein Handy-Wallet.</p>
+
+    <a class="btn btn-apple" id="apple" href="Notfallkarte.pkpass">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg>
+      <span data-t="apple">Zu Apple Wallet hinzuf&uuml;gen</span>
+    </a>
+    <a class="btn btn-google" id="google" href="https://pay.google.com/gp/v/save/eyJ0eXAiOiAiSldUIiwgImFsZyI6ICJSUzI1NiIsICJraWQiOiAiMjViYjg4MzNjNmU1ZThhYWJjYjMxZjkzYTI5N2JlZmNiNzRiYzJjMiJ9.eyJpc3MiOiAiemNzLW5vdGZhbGxrYXJ0ZUBub3RmYWxsa2FydGUuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCAiYXVkIjogImdvb2dsZSIsICJvcmlnaW5zIjogWyJodHRwczovL3pjc2NoLmdpdGh1Yi5pbyJdLCAidHlwIjogInNhdmV0b3dhbGxldCIsICJwYXlsb2FkIjogeyJnZW5lcmljT2JqZWN0cyI6IFt7ImlkIjogIjMzODgwMDAwMDAwMjMxNzE2NTUubm90ZmFsbGthcnRlLXp3ZWlmZWwtY28ifV19fQ.gxfB1vxuZqwpz8d6cTaC_yWTtnEyR6MrvNa3FA8rw6q36NrFzpq2iqQxeu_eGUmYRiY89Y1O37_07e_OZBPYZmAERYOkn_hHsRb8GXMhqpbg8-wr7i2FG56mcOqoSuRBrD7s8BRj0_G0lDSA2NndA1H06Lak68sF-VkK0BUbZhVJdE4Q7s2xmhtrufLwTjsrbxyekNRDub1MmkWYqOGedJ5MujPk6Vt5dVz8QUdHbULAyi1NBchqjnSWzh9DNuGiNYP56UcbqfheLYPDYzPj438WzSiH46o7n9UZ2LM7RQzwi-_ytS1ApS2_9MIYQVByP_va44mJOeULbIEh6-fITg">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3z"/><path fill="#34A853" d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22z"/><path fill="#FBBC05" d="M6.4 14c-.2-.6-.3-1.3-.3-2s.1-1.4.3-2V7.4H3.1a10 10 0 0 0 0 9.2L6.4 14z"/><path fill="#EA4335" d="M12 5.9c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 0 0 3.1 7.4L6.4 10C7.2 7.7 9.4 5.9 12 5.9z"/></svg>
+      <span data-t="google">Zu Google Wallet hinzuf&uuml;gen</span>
+    </a>
+
+    <p class="hint" data-t="hint">iPhone: &laquo;Apple Wallet&raquo; w&auml;hlen und oben rechts auf &laquo;Hinzuf&uuml;gen&raquo; tippen.<br>
+    Android: &laquo;Google Wallet&raquo; w&auml;hlen und &laquo;Speichern&raquo; tippen.</p>
+
+    <div class="desktop" id="desktop">
+      <p class="hint" data-t="desktop">Du bist am Computer. Scanne diesen Code mit der Handykamera:</p>
+      <img src="qr.png" id="qr" alt="QR-Code zu dieser Seite">
+    </div>
+  </div>
+  <footer data-t="footer">Im Notfall zuerst 144 anrufen.<br>Die Karte ersetzt keinen Versicherungsausweis.</footer>
+</main>
+<script>
+  (function () {
+    var T = {
+      fr: { title: "Carte d\u2019urgence Z&CO.", h1: "Carte d\u2019urgence",
+            lead: "La carte d\u2019urgence avec tous les num\u00e9ros d\u2019urgence importants pour le Wallet de ton t\u00e9l\u00e9phone.",
+            apple: "Ajouter \u00e0 Apple Wallet", google: "Ajouter \u00e0 Google Wallet",
+            hint: "iPhone : choisir \u00ab Apple Wallet \u00bb et toucher \u00ab Ajouter \u00bb en haut \u00e0 droite.<br>Android : choisir \u00ab Google Wallet \u00bb et toucher \u00ab Enregistrer \u00bb.",
+            desktop: "Tu es sur un ordinateur. Scanne ce code avec l\u2019appareil photo du t\u00e9l\u00e9phone :",
+            qr: "Code QR vers cette page",
+            footer: "En cas d\u2019urgence, appeler d\u2019abord le 144.<br>La carte ne remplace pas une carte d\u2019assurance.",
+            openApple: "Ouverture d\u2019Apple Wallet \u2026", openGoogle: "Ouverture de Google Wallet \u2026" },
+      it: { title: "Carta d\u2019emergenza Z&CO.", h1: "Carta d\u2019emergenza",
+            lead: "La carta d\u2019emergenza con tutti i numeri d\u2019emergenza importanti per il Wallet del tuo telefono.",
+            apple: "Aggiungi ad Apple Wallet", google: "Aggiungi a Google Wallet",
+            hint: "iPhone: scegliere \u00abApple Wallet\u00bb e toccare \u00abAggiungi\u00bb in alto a destra.<br>Android: scegliere \u00abGoogle Wallet\u00bb e toccare \u00abSalva\u00bb.",
+            desktop: "Sei al computer. Scansiona questo codice con la fotocamera del telefono:",
+            qr: "Codice QR per questa pagina",
+            footer: "In caso di emergenza chiamare prima il 144.<br>La carta non sostituisce una tessera assicurativa.",
+            openApple: "Apertura di Apple Wallet \u2026", openGoogle: "Apertura di Google Wallet \u2026" }
+    };
+    var nodes = document.querySelectorAll("[data-t]"), de = { title: document.title, qr: document.getElementById("qr").alt,
+      openApple: "Apple Wallet wird ge\u00f6ffnet \u2026", openGoogle: "Google Wallet wird ge\u00f6ffnet \u2026" };
+    for (var i = 0; i < nodes.length; i++) de[nodes[i].getAttribute("data-t")] = nodes[i].innerHTML;
+    T.de = de;
+    var lang = "de", prefs = navigator.languages || [navigator.language || ""];
+    for (var j = 0; j < prefs.length; j++) {
+      var p = String(prefs[j]).slice(0, 2).toLowerCase();
+      if (T[p]) { lang = p; break; }
+    }
+    function apply(l) {
+      lang = l; var d = T[l];
+      document.documentElement.lang = l + "-CH"; document.title = d.title; document.getElementById("qr").alt = d.qr;
+      for (var k = 0; k < nodes.length; k++) nodes[k].innerHTML = d[nodes[k].getAttribute("data-t")];
+      var links = document.querySelectorAll(".lang a");
+      for (var m = 0; m < links.length; m++) links[m].className = links[m].getAttribute("data-lang") === l ? "on" : "";
+    }
+    var langLinks = document.querySelectorAll(".lang a");
+    for (var n = 0; n < langLinks.length; n++) langLinks[n].onclick = function (e) { e.preventDefault(); apply(this.getAttribute("data-lang")); };
+    apply(lang);
+
+    var ua = navigator.userAgent || "";
+    var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var isAndroid = /Android/i.test(ua);
+    var status = document.getElementById("status");
+    var apple = document.getElementById("apple");
+    var google = document.getElementById("google");
+    // Only redirect once per visit, so "Back" doesn't loop.
+    var already = /[?&]stay=1/.test(location.search);
+    if (isIOS) {
+      google.style.display = "none";
+      if (!already) { status.textContent = T[lang].openApple; history.replaceState(null, "", "?stay=1"); location.href = apple.href; }
+    } else if (isAndroid) {
+      apple.style.display = "none";
+      if (!already) { status.textContent = T[lang].openGoogle; history.replaceState(null, "", "?stay=1"); location.href = google.href; }
+    } else {
+      document.getElementById("desktop").style.display = "block";
+    }
+  })();
+</script>
+</body>
+</html>
